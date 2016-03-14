@@ -1,6 +1,6 @@
 ```javascript
 Meteor.publish("profileFor", function(userIdOrUsername) {
   check(userIdOrUsername, String);
-  return ProfilesCollection.find({$or:[{userId:userIdOrUsername}, {username:userIdOrUsername}]});
+  return Profile.collection.find({$or:[{userId:userIdOrUsername}, {username:userIdOrUsername}]});
 });
 ```
